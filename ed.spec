@@ -1,10 +1,10 @@
 Summary: The GNU line editor.
 Name: ed
 Version: 0.2
-Release: 20
-Copyright: GPL
+Release: 21
+License: GPL
 Group: Applications/Text
-Source: ftp://prep.ai.mit.edu/pub/gnu/%{name}-%{version}.tar.gz
+Source: ftp://prep.ai.mit.edu/pub/gnu/%{name}/%{name}-%{version}.tar.gz
 Patch0: ed-mkstemp.patch
 Prereq: /sbin/install-info
 Buildroot: %{_tmppath}/%{name}-root
@@ -54,6 +54,10 @@ rm -rf $RPM_BUILD_ROOT
 %{_mandir}/*/*
 
 %changelog
+* Sat Jul 07 2001 Karsten Hopp <karsten@redhat.de>
+- Copyright -> License
+- fix URL
+
 * Sun Jun 24 2001 Elliot Lee <sopwith@redhat.com>
 - Bump release + rebuild.
 
