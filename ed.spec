@@ -1,10 +1,11 @@
 Summary: The GNU line editor.
 Name: ed
 Version: 0.2
-Release: 17
+Release: 19
 Copyright: GPL
 Group: Applications/Text
 Source: ftp://prep.ai.mit.edu/pub/gnu/%{name}-%{version}.tar.gz
+Patch0: ed-mkstemp.patch
 Prereq: /sbin/install-info
 Buildroot: %{_tmppath}/%{name}-root
 
@@ -20,6 +21,7 @@ won't use it.
 
 %prep
 %setup -q
+%patch0 -p1
 
 %build
 chmod 755 configure
@@ -52,6 +54,12 @@ rm -rf $RPM_BUILD_ROOT
 %{_mandir}/*/*
 
 %changelog
+* Mon Dec 04 2000 Karsten Hopp <karsten@redhat.de>
+- back out fixes for compiler warnings
+
+* Wed Nov 29 2000 Karsten Hopp <karsten@redhat.de>
+- Security bugfix (mkstemp instead of mktemp) Bugzilla #21470
+
 * Wed Jul 12 2000 Prospector <bugzilla@redhat.com>
 - automatic rebuild
 
