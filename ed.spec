@@ -1,11 +1,11 @@
 Summary: The GNU line editor.
 Name: ed
 Version: 0.2
-Release: 36
+Release: 37
 License: GPL
-Group: Applications/Text
-Source: ftp://prep.ai.mit.edu/pub/gnu/%{name}/%{name}-%{version}.tar.gz
-URL: ftp://ftp.gnu.org/pub/gnu/ed/
+Group:	Applications/Text
+Source: ftp://ftp.gnu.org/gnu/ed/%{name}-%{version}.tar.gz
+URL: 	http://www.gnu.org/software/ed/
 Patch0: ed-mkstemp.patch
 Patch1: ed-0.2-autoconf253.patch
 Patch2: ed-0.2-regex.patch
@@ -55,12 +55,15 @@ rm -rf $RPM_BUILD_ROOT
 
 %files
 %defattr(-,root,root)
-%doc NEWS POSIX README THANKS
+%doc ChangeLog NEWS POSIX README THANKS TODO
 /bin/*
 %{_infodir}/ed.info.gz
 %{_mandir}/*/*
 
 %changelog
+* Mon Jan 03 2005 Karsten Hopp <karsten@redhat.de> 0.2-37
+- spec file fix from Marcin Garski (#143723)
+
 * Tue Jun 15 2004 Elliot Lee <sopwith@redhat.com>
 - rebuilt
 
