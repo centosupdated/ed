@@ -1,7 +1,7 @@
 Summary: The GNU line editor.
 Name: ed
 Version: 0.2
-Release: 31
+Release: 34
 License: GPL
 Group: Applications/Text
 Source: ftp://prep.ai.mit.edu/pub/gnu/%{name}/%{name}-%{version}.tar.gz
@@ -61,6 +61,15 @@ rm -rf $RPM_BUILD_ROOT
 %{_mandir}/*/*
 
 %changelog
+* Tue Jun 17 2003 Karsten Hopp <karsten@redhat.de> 0.2-34
+- rebuild
+
+* Tue Jun 17 2003 Karsten Hopp <karsten@redhat.de> 0.2-33
+- rebuild to fix crt*.o problems
+
+* Wed Jun 04 2003 Elliot Lee <sopwith@redhat.com>
+- rebuilt
+
 * Wed Jan 22 2003 Tim Powers <timp@redhat.com>
 - rebuilt
 
