@@ -1,7 +1,7 @@
 Summary: The GNU line editor.
 Name: ed
 Version: 0.2
-Release: 38.2.1
+Release: 38.2.2
 License: GPL
 Group:	Applications/Text
 Source: ftp://ftp.gnu.org/gnu/ed/%{name}-%{version}.tar.gz
@@ -61,6 +61,9 @@ rm -rf $RPM_BUILD_ROOT
 %{_mandir}/*/*
 
 %changelog
+* Wed Jul 12 2006 Jesse Keating <jkeating@redhat.com> - 0.2-38.2.2
+- rebuild
+
 * Fri Feb 10 2006 Jesse Keating <jkeating@redhat.com> - 0.2-38.2.1
 - bump again for double-long bug on ppc(64)
 
