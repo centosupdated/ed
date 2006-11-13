@@ -33,7 +33,7 @@ mkdir -p $RPM_BUILD_ROOT%{_mandir}/man1
 %makeinstall bindir=$RPM_BUILD_ROOT/bin \
 	mandir=$RPM_BUILD_ROOT%{_mandir}/man1
 
-rm -f $RPM_BUILD_ROOT%{_infodir}/dir.gz
+rm -f $RPM_BUILD_ROOT%{_infodir}/dir*
 gzip -9qnf  $RPM_BUILD_ROOT%{_infodir}/*
 install doc/ed.1 $RPM_BUILD_ROOT%{_mandir}/man1
 
