@@ -1,7 +1,7 @@
 Summary: The GNU line editor.
 Name: ed
 Version: 0.3
-Release: 1
+Release: 2
 License: GPL
 Group:	Applications/Text
 Source: ftp://ftp.gnu.org/gnu/ed/%{name}-%{version}.tar.bz2
@@ -53,9 +53,12 @@ rm -rf $RPM_BUILD_ROOT
 %doc ChangeLog NEWS README TODO AUTHORS COPYING
 /bin/*
 %{_infodir}/ed.info.gz
-%{_mandir}/*/*
+%attr(0644,root,root) %{_mandir}/*/*
 
 %changelog
+* Thu Jan 18 2007 Karsten Hopp <karsten@redhat.com> 0.3-2
+- fix man page permissions (#222581)
+
 * Mon Nov 13 2006 Karsten Hopp <karsten@redhat.com> 0.3-1
 - update to ed-0.3
 
