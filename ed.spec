@@ -1,7 +1,7 @@
 Summary: The GNU line editor.
 Name: ed
-Version: 0.3
-Release: 3
+Version: 0.4
+Release: 1
 License: GPL
 Group:	Applications/Text
 Source: ftp://ftp.gnu.org/gnu/ed/%{name}-%{version}.tar.bz2
@@ -56,6 +56,9 @@ rm -rf $RPM_BUILD_ROOT
 %attr(0644,root,root) %{_mandir}/*/*
 
 %changelog
+* Tue Jan 23 2007 Karsten Hopp <karsten@redhat.com> 0.4-1
+- new upstream version
+
 * Thu Jan 18 2007 Karsten Hopp <karsten@redhat.com> 0.3-3
 - don't abort (un)install scriptlets when _excludedocs is set (Ville Skyttä)
 
