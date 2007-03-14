@@ -1,7 +1,7 @@
 Summary: The GNU line editor
 Name: ed
-Version: 0.4
-Release: 3
+Version: 0.5
+Release: 1
 License: GPL
 Group:  Applications/Text
 Source: ftp://ftp.gnu.org/gnu/ed/%{name}-%{version}.tar.bz2
@@ -9,7 +9,6 @@ URL:    http://www.gnu.org/software/ed/
 Requires(post): /sbin/install-info
 Requires(preun): /sbin/install-info
 Buildroot: %{_tmppath}/%{name}-%{version}-%{release}-root-%(%{__id_u} -n)
-BuildRequires: autoconf
 
 %description
 Ed is a line-oriented text editor, used to create, display, and modify
@@ -58,6 +57,9 @@ rm -rf $RPM_BUILD_ROOT
 %{_mandir}/*/*
 
 %changelog
+* Wed Mar 14 2007 Karsten Hopp <karsten@redhat.com> 0.5-1
+- version 0.5, fixes #228329
+
 * Mon Feb 05 2007 Karsten Hopp <karsten@redhat.com> 0.4-3
 - clean up spec file for merge review (#225717)
 
