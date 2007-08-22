@@ -1,8 +1,8 @@
 Summary: The GNU line editor
 Name: ed
 Version: 0.7
-Release: 1%{?dist}
-License: GPL
+Release: 2%{?dist}
+License: GPL3+
 Group:  Applications/Text
 Source: ftp://ftp.gnu.org/gnu/ed/%{name}-%{version}.tar.bz2
 URL:    http://www.gnu.org/software/ed/
@@ -57,6 +57,9 @@ rm -rf $RPM_BUILD_ROOT
 %{_mandir}/*/*
 
 %changelog
+* Wed Aug 22 2007 Karsten Hopp <karsten@redhat.com> 0.7-2
+- update license tags
+
 * Mon Jul 23 2007 Karsten Hopp <karsten@redhat.com> 0.7-1
 - update to 0.7 to fix an endless loop (#234689)
 - add disttag
