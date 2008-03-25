@@ -1,8 +1,8 @@
 Summary: The GNU line editor
 Name: ed
 Version: 0.8
-Release: 2%{?dist}
-License: GPL3+
+Release: 3%{?dist}
+License: GPLv3+
 Group:  Applications/Text
 Source: ftp://ftp.gnu.org/gnu/ed/%{name}-%{version}.tar.bz2
 URL:    http://www.gnu.org/software/ed/
@@ -57,6 +57,9 @@ rm -rf $RPM_BUILD_ROOT
 %{_mandir}/*/*
 
 %changelog
+* Mon Mar 23 2008 Tom "spot" Callaway <tcallawa@redhat.com> - 0.8-3
+- fix license tag
+
 * Tue Feb 19 2008 Fedora Release Engineering <rel-eng@fedoraproject.org> - 0.8-2
 - Autorebuild for GCC 4.3
 
