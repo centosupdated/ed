@@ -1,7 +1,7 @@
 Summary: The GNU line editor
 Name: ed
-Version: 0.8
-Release: 3%{?dist}
+Version: 0.9
+Release: 1%{?dist}
 License: GPLv3+
 Group:  Applications/Text
 Source: ftp://ftp.gnu.org/gnu/ed/%{name}-%{version}.tar.bz2
@@ -57,6 +57,9 @@ rm -rf $RPM_BUILD_ROOT
 %{_mandir}/*/*
 
 %changelog
+* Tue Jun 24 2008 Karsten Hopp <karsten@redhat.com> 0.9-1
+- version 0.9
+
 * Mon Mar 23 2008 Tom "spot" Callaway <tcallawa@redhat.com> - 0.8-3
 - fix license tag
 
