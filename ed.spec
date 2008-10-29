@@ -1,6 +1,6 @@
 Summary: The GNU line editor
 Name: ed
-Version: 0.9
+Version: 1.1
 Release: 1%{?dist}
 License: GPLv3+
 Group:  Applications/Text
@@ -57,6 +57,9 @@ rm -rf $RPM_BUILD_ROOT
 %{_mandir}/*/*
 
 %changelog
+* Wed Oct 29 2008 Karsten Hopp <karsten@redhat.com> 1.1-1
+- update to lastest version, fixes CVE-2008-3916
+
 * Tue Jun 24 2008 Karsten Hopp <karsten@redhat.com> 0.9-1
 - version 0.9
 
