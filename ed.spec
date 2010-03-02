@@ -1,10 +1,10 @@
 Summary: The GNU line editor
 Name: ed
-Version: 1.1
-Release: 3%{?dist}
+Version: 1.4
+Release: 1%{?dist}
 License: GPLv3+
 Group:  Applications/Text
-Source: ftp://ftp.gnu.org/gnu/ed/%{name}-%{version}.tar.bz2
+Source: ftp://ftp.gnu.org/gnu/ed/%{name}-%{version}.tar.gz
 URL:    http://www.gnu.org/software/ed/
 Requires(post): /sbin/install-info
 Requires(preun): /sbin/install-info
@@ -57,6 +57,9 @@ rm -rf $RPM_BUILD_ROOT
 %{_mandir}/*/*
 
 %changelog
+* Tue Mar 02 2010 Karsten Hopp <karsten@redhat.com> 1.4-1
+- update to latest version
+
 * Fri Jul 24 2009 Fedora Release Engineering <rel-eng@lists.fedoraproject.org> - 1.1-3
 - Rebuilt for https://fedoraproject.org/wiki/Fedora_12_Mass_Rebuild
 
@@ -64,7 +67,7 @@ rm -rf $RPM_BUILD_ROOT
 - Rebuilt for https://fedoraproject.org/wiki/Fedora_11_Mass_Rebuild
 
 * Wed Oct 29 2008 Karsten Hopp <karsten@redhat.com> 1.1-1
-- update to lastest version, fixes CVE-2008-3916
+- update to latest version, fixes CVE-2008-3916
 
 * Tue Jun 24 2008 Karsten Hopp <karsten@redhat.com> 0.9-1
 - version 0.9
