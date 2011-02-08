@@ -1,7 +1,7 @@
 Summary: The GNU line editor
 Name: ed
 Version: 1.5
-Release: 1%{?dist}
+Release: 2%{?dist}
 License: GPLv3+
 Group:  Applications/Text
 Source: ftp://ftp.gnu.org/gnu/ed/%{name}-%{version}.tar.gz
@@ -56,6 +56,9 @@ rm -rf $RPM_BUILD_ROOT
 %{_mandir}/*/*
 
 %changelog
+* Tue Feb 08 2011 Fedora Release Engineering <rel-eng@lists.fedoraproject.org> - 1.5-2
+- Rebuilt for https://fedoraproject.org/wiki/Fedora_15_Mass_Rebuild
+
 * Mon Jan 24 2011 Karsten Hopp <karsten@redhat.com> 1.5-1
 - update to version 1.5 (#630693)
 
