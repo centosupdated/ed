@@ -1,10 +1,10 @@
 Summary: The GNU line editor
 Name: ed
-Version: 1.9
-Release: 2%{?dist}
+Version: 1.10
+Release: 1%{?dist}
 License: GPLv3+, GFDL
 Group:  Applications/Text
-Source: ftp://ftp.gnu.org/gnu/ed/%{name}-%{version}.tar.gz
+Source: ftp://ftp.gnu.org/gnu/ed/%{name}-%{version}.tar.lz
 URL:    http://www.gnu.org/software/ed/
 Requires(post): /sbin/install-info
 Requires(preun): /sbin/install-info
@@ -54,6 +54,9 @@ fi
 %{_mandir}/*/*
 
 %changelog
+* Mon Feb 24 2014 Karsten Hopp <karsten@redhat.com> 1.10-1
+- update to 1.10
+
 * Wed Jul 31 2013 Karsten Hopp <karsten@redhat.com> 1.9-2
 - add GFDL to licenses
 
