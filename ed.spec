@@ -4,7 +4,7 @@ Version: 1.10
 Release: 1%{?dist}
 License: GPLv3+, GFDL
 Group:  Applications/Text
-Source: ftp://ftp.gnu.org/gnu/ed/%{name}-%{version}.tar.lz
+Source: ftp://ftp.gnu.org/gnu/ed/%{name}-%{version}.tar.bz2
 URL:    http://www.gnu.org/software/ed/
 Requires(post): /sbin/install-info
 Requires(preun): /sbin/install-info
