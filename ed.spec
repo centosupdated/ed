@@ -1,7 +1,7 @@
 Summary: The GNU line editor
 Name: ed
 Version: 1.10
-Release: 2%{?dist}
+Release: 3%{?dist}
 License: GPLv3+, GFDL
 Group:  Applications/Text
 Source: ftp://ftp.gnu.org/gnu/ed/%{name}-%{version}.tar.bz2
@@ -54,6 +54,9 @@ fi
 %{_mandir}/*/*
 
 %changelog
+* Sat Aug 16 2014 Fedora Release Engineering <rel-eng@lists.fedoraproject.org> - 1.10-3
+- Rebuilt for https://fedoraproject.org/wiki/Fedora_21_22_Mass_Rebuild
+
 * Sat Jun 07 2014 Fedora Release Engineering <rel-eng@lists.fedoraproject.org> - 1.10-2
 - Rebuilt for https://fedoraproject.org/wiki/Fedora_21_Mass_Rebuild
 
