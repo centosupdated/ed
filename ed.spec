@@ -57,7 +57,7 @@ fi
 * Wed Feb 03 2016 Fedora Release Engineering <releng@fedoraproject.org> - 1.12-2
 - Rebuilt for https://fedoraproject.org/wiki/Fedora_24_Mass_Rebuild
 
-* Wed Nov 12 2015 Karsten Hopp <karsten@redhat.com> - 1.12-1
+* Thu Nov 12 2015 Karsten Hopp <karsten@redhat.com> - 1.12-1
 - update to 1.12
 
 * Wed Jun 17 2015 Fedora Release Engineering <rel-eng@lists.fedoraproject.org> - 1.10-5
