@@ -1,9 +1,11 @@
 Summary: The GNU line editor
 Name: ed
-Version: 1.13
+Version: 1.14.1
 Release: 1%{?dist}
 License: GPLv3+, GFDL
 Group:  Applications/Text
+# Note:  Upstream provides only lzip compressed tarballs which 
+# koji can't handle. Repackaging required:
 Source: ftp://ftp.gnu.org/gnu/ed/%{name}-%{version}.tar.bz2
 URL:    http://www.gnu.org/software/ed/
 Requires(post): /sbin/install-info
@@ -54,6 +56,9 @@ fi
 %{_mandir}/*/*
 
 %changelog
+* Thu Jan 12 2017 Karsten Hopp <karsten@redhat.com> - 1.14-1
+- update to 1.14
+
 * Tue Apr 05 2016 Karsten Hopp <karsten@redhat.com> 1.13-1
 - update to 1.13
 
