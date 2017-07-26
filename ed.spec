@@ -1,7 +1,7 @@
 Summary: The GNU line editor
 Name: ed
 Version: 1.14.1
-Release: 2%{?dist}
+Release: 3%{?dist}
 License: GPLv3+, GFDL
 Group:  Applications/Text
 # Note:  Upstream provides only lzip compressed tarballs which 
@@ -57,6 +57,9 @@ fi
 %{_mandir}/*/*
 
 %changelog
+* Wed Jul 26 2017 Fedora Release Engineering <releng@fedoraproject.org> - 1.14.1-3
+- Rebuilt for https://fedoraproject.org/wiki/Fedora_27_Mass_Rebuild
+
 * Wed Feb 01 2017 Stephen Gallagher <sgallagh@redhat.com> - 1.14.1-2
 - Add missing %%license macro
 
