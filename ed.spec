@@ -23,7 +23,6 @@ won't use it.
 
 %prep
 %setup -q
-rm -f stamp-h.in
 
 %build
 %configure
@@ -40,8 +39,6 @@ rm -vrf %{buildroot}%{_infodir}/dir
 if [ $1 = 0 ] ; then
   /sbin/install-info --delete %{_infodir}/%{name}.info %{_infodir}/dir || :
 fi
-
-%clean
 
 %files
 %license COPYING
