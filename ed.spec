@@ -3,7 +3,6 @@ Name: ed
 Version: 1.14.1
 Release: 4%{?dist}
 License: GPLv3+, GFDL
-Group:  Applications/Text
 # Note:  Upstream provides only lzip compressed tarballs which 
 # koji can't handle. Repackaging required:
 Source: ftp://ftp.gnu.org/gnu/ed/%{name}-%{version}.tar.bz2
