@@ -48,7 +48,6 @@ fi
 %clean
 
 %files
-%defattr(-,root,root)
 %license COPYING
 %doc ChangeLog NEWS README TODO AUTHORS
 /bin/*
