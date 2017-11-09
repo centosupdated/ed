@@ -27,7 +27,7 @@ rm -f stamp-h.in
 
 %build
 %configure
-make %{?_smp_mflags} CFLAGS="%{optflags}" 
+make %{?_smp_mflags} CFLAGS="%{optflags}" LDFLAGS="%{__global_ldflags}"
 
 %install
 %make_install
