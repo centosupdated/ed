@@ -1,13 +1,14 @@
 Summary: The GNU line editor
 Name: ed
 Version: 1.14.2
-Release: 2%{?dist}
+Release: 3%{?dist}
 License: GPLv3+, GFDL
 # Note:  Upstream provides only lzip compressed tarballs which 
 # koji can't handle. Repackaging required:
 #Source: https://download.savannah.gnu.org/releases/ed/%{name}-%{version}.tar.lz
 Source: %{name}-%{version}.tar.xz
 URL:    http://www.gnu.org/software/ed/
+BuildRequires: gcc
 Requires(post): info
 Requires(preun): info
 
@@ -50,6 +51,9 @@ fi
 %{_infodir}/ed.info*
 
 %changelog
+* Wed Feb 21 2018 Karsten Hopp <karsten@redhat.com> - 1.14.2-3
+- buildrequire gcc
+
 * Wed Feb 07 2018 Fedora Release Engineering <releng@fedoraproject.org> - 1.14.2-2
 - Rebuilt for https://fedoraproject.org/wiki/Fedora_28_Mass_Rebuild
 
