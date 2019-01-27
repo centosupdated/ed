@@ -33,14 +33,6 @@ won't use it.
 %make_install
 rm -vrf %{buildroot}%{_infodir}/dir
 
-%post
-/sbin/install-info %{_infodir}/%{name}.info %{_infodir}/dir || :
-
-%preun
-if [ $1 = 0 ] ; then
-  /sbin/install-info --delete %{_infodir}/%{name}.info %{_infodir}/dir || :
-fi
-
 %files
 %license COPYING
 %doc ChangeLog NEWS README TODO AUTHORS
