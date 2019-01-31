@@ -1,7 +1,7 @@
 Summary: The GNU line editor
 Name: ed
 Version: 1.14.2
-Release: 5%{?dist}
+Release: 6%{?dist}
 License: GPLv3+ and GFDL
 # Note:  Upstream provides only lzip compressed tarballs which 
 # koji can't handle. Repackaging required:
@@ -43,6 +43,9 @@ rm -vrf %{buildroot}%{_infodir}/dir
 %{_infodir}/ed.info*
 
 %changelog
+* Thu Jan 31 2019 Fedora Release Engineering <releng@fedoraproject.org> - 1.14.2-6
+- Rebuilt for https://fedoraproject.org/wiki/Fedora_30_Mass_Rebuild
+
 * Tue Oct 9 2018 Karsten Hopp <karsten@redhat.com> - 1.14.2-5
 - fix license tag
 
