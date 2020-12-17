@@ -9,6 +9,7 @@ License: GPLv3+ and GFDL
 Source: %{name}-%{version}.tar.xz
 URL:    http://www.gnu.org/software/ed/
 BuildRequires: gcc
+BuildRequires: make
 Requires(post): info
 Requires(preun): info
 
