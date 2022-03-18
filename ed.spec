@@ -1,42 +1,58 @@
 Summary: The GNU line editor
 Name: ed
-Version: 1.14.2
+Version: 1.18
 Release: %autorelease
-License: GPLv3+ and GFDL
-# Note:  Upstream provides only lzip compressed tarballs which 
-# koji can't handle. Repackaging required:
-#Source: https://download.savannah.gnu.org/releases/ed/%{name}-%{version}.tar.lz
-Source: %{name}-%{version}.tar.xz
-URL:    http://www.gnu.org/software/ed/
+
+# The entire source is GPLv2 except doc/ed.info and doc/ed.texi, which are GFDL
+License: GPLv2 and GFDL
+URL:     https://www.gnu.org/software/ed/
+Source0: https://download.savannah.gnu.org/releases/ed/%{name}-%{version}.tar.lz
+Source1: https://download.savannah.gnu.org/releases/ed/%{name}-%{version}.tar.lz.sig
+Source2: https://keyserver.ubuntu.com/pks/lookup?op=get&search=0x8FE99503132D7742#./antoniodiazdiaz-keyring.asc
+
 BuildRequires: gcc
 BuildRequires: make
-Requires(post): info
-Requires(preun): info
+BuildRequires: lzip
+# for gpg verification
+BuildRequires: gnupg2
 
 %description
-Ed is a line-oriented text editor, used to create, display, and modify
-text files (both interactively and via shell scripts).  For most
-purposes, ed has been replaced in normal usage by full-screen editors
-(emacs and vi, for example).
-
-Ed was the original UNIX editor, and may be used by some programs.  In
-general, however, you probably don't need to install it and you probably
-won't use it.
+ed is a line-oriented text editor, used to create, display, and modify text
+files (both interactively and via shell scripts). For most purposes, ed has been
+replaced in normal usage by full-screen editors (emacs and vi, for example).
 
 %prep
-%setup -q
+%{gpgverify} --keyring='%{SOURCE2}' --signature='%{SOURCE1}' --data='%{SOURCE0}'
+
+%autosetup
 
 %build
-%configure
-%make_build CFLAGS="%{optflags}" LDFLAGS="%{__global_ldflags}"
+%set_build_flags
+# Custom configure script; not Autoconf, so we do not use %%configure macro
+./configure \
+    --prefix=%{_prefix} \
+    --exec-prefix=%{_exec_prefix} \
+    --bindir=%{_bindir} \
+    --datarootdir=%{_datadir} \
+    --infodir=%{_infodir} \
+    --mandir=%{_mandir} \
+    --program-prefix=%{?_program_prefix} \
+    CC="${CC-gcc}" \
+    CPPFLAGS="${CPPFLAGS}" \
+    CFLAGS="${CFLAGS}" \
+    LDFLAGS="${LDFLAGS}"
+%make_build
 
 %install
 %make_install
 rm -vrf %{buildroot}%{_infodir}/dir
 
+%check
+%make_build check
+
 %files
-%license COPYING
-%doc ChangeLog NEWS README TODO AUTHORS
+%license COPYING doc/fdl.texi
+%doc ChangeLog NEWS README AUTHORS
 %{_bindir}/ed
 %{_bindir}/red
 %{_mandir}/man1/ed.1*
